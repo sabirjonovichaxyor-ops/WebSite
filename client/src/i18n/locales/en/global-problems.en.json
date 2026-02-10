@@ -1,0 +1,8 @@
+{
+  "severity": {
+    "label": "Severity level"
+  },
+  "impact": {
+    "label": "Impact level:"
+  }
+}

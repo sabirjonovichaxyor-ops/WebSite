@@ -1,0 +1,19 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env --allow-read --watch index.ts",
+    "serve": "deno run --allow-net --allow-env --allow-read index.ts",
+    "test": "deno test --allow-net --allow-env"
+  },
+  "compilerOptions": {
+    "lib": ["deno.ns", "deno.window", "dom", "dom.iterable"],
+    "target": "es2020",
+    "module": "esnext",
+    "strict": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "imports": {
+    "@std/assert": "https://deno.land/std@0.208.0/assert/mod.ts",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.57.4"
+  }
+}

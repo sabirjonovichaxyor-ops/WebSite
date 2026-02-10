@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "title": "ProblemSolutions",
+    "subtitle": "Jamiyat muammolarini hal qilish"
+  },
+
+  "hero": {
+    "title_line1": "Kelajakni birgalikda",
+    "title_line2": "quramiz",
+    "description": "Hamkorlikda muammolarni aniqlash, muhokama qilish va hal qilish uchun zamonaviy platformaga qo'shiling."
+  },
+
+  "features": {
+    "members": "5,800+ faol hamkasblar",
+    "solved": "1,250+ hal qilingan muammo",
+    "security": "Bank darajasida xavfsizlik",
+    "realtime": "Real vaqtda yangilanishlar"
+  },
+
+  "testimonials": {
+    "recommended": "5,800+ ishtirokchi tavsiya qiladi",
+    "quote": "“ProblemHub yordamida mahallamizdagi muammoni bir haftada hal qildik. Hamkorlikda ishlash ajoyib!”",
+    "author": "Aziza Alimova"
+  },
+
+  "form": {
+    "title": "Ro'yxatdan o'tish",
+    "takes_time": "3 daqiqa vaqt oladi",
+
+    "full_name": "To'liq ism",
+    "full_name_placeholder": "Ismingiz va familiyangiz",
+
+    "email": "Email manzil",
+    "email_placeholder": "email@example.com",
+
+    "password": "Parol",
+    "confirm_password": "Parolni tasdiqlang",
+
+    "or_continue_with": "yoki bilan davom eting",
+
+    "login_link": "Kirish",
+
+    "have_an_account": "Allaqachon hisobingiz bormi?",
+
+    "registering": "Ro'yxatdan o'tilmoqda...",
+
+    "register_button": "Ro'yxatdan o'tish",
+
+    "by_registering": "Ro'yhatdan o'tish orqali siz",
+    "terms_of_use": "Foydalanish shartlari",
+    "privacy_policy": "Maxfiylik siyosati",
+    "or": "va",
+    "agree": "ga rozilik bildirasiz.",
+
+    "password_requirements": {
+      "label": "Parol kuchliligi:",
+      "weak": "Juda zaif",
+      "medium": "Zaif",
+      "good": "Yaxshi",
+      "strong": "Juda kuchli"
+    },
+
+    "password_match": {
+      "match": "Parollar mos keladi",
+      "no_match": "Parollar mos kelmaydi"
+    },
+
+    "errors": {
+      "password_mismatch": "Parollar mos kelmaydi",
+      "password_length": "Parol kamida 8 ta belgidan iborat bo'lishi kerak",
+      "password_weak": "Parol juda zaif. Iltimos, kuchliroq parol tanlang"
+    },
+
+    "success": {
+      "title": "Tabriklaymiz!",
+      "description": "Hisobingiz muvaffaqiyatli yaratildi. Jamiyat muammolarini hal qilishga hissa qo'shing.",
+      "redirecting": "Siz asosiy sahifaga yo'naltirilmoqdasiz..."
+    }
+  }
+}

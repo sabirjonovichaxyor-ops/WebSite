@@ -1,0 +1,81 @@
+{
+  "title": "Global Muammolar",
+  "subtitle": "Insoniyat oldidagi eng dolzarb muammolar",
+  "description": "Bu muammolar har birimizning hayotiga bevosita ta'sir qiladi. Har bir muammoning jiddiylik darajasi va ta'sir ko'rsatkichi bilan inson psixologiyasiga chuqur ta'sir o'tkazish maqsadida tayyorlangan. Birgalikda yechim topamiz!",
+
+  "problems": [
+    {
+      "title": "Iqlim o'zgarishi",
+      "description": "Dunyoning haroratining tez sur'atlarda oshishi, ekstremal ob-havo hodisalari va tabiiy ofatlar butun insoniyat uchun global tahdid.",
+      "category": "ATROF-MUHIT",
+      "severity": 92,
+      "impact": "Har yili 20 million kishi migratsiyaga majbur",
+      "stats": [
+        { "label": "Harorat o'sishi", "value": "+1.2°C" },
+        { "label": "Yo'qolgan muz", "value": "28%" }
+      ]
+    },
+    {
+      "title": "Salomatlik inqirozi",
+      "description": "Pandemiya tayyorgarliklarining yetishmasligi, ruhiy salomatlik muammolari va tengsiz tibbiy xizmatlar.",
+      "category": "SALOMATLIK",
+      "severity": 88,
+      "impact": "Har yili 17.9 million kishi yurak-qon tomir kasalliklaridan vafot etadi",
+      "stats": [
+        { "label": "Ruhiy kasallik", "value": "970M" },
+        { "label": "COVID-19", "value": "7M+" }
+      ]
+    },
+    {
+      "title": "Iqtisodiy tengsizlik",
+      "description": "Boy va kambag'al o'rtasidagi tafovutning kuchayishi, ishsizlikning oshishi va moliyaviy beqarorlik.",
+      "category": "IQTISODIYOT",
+      "severity": 85,
+      "impact": "Dunyo boyligining 45% eng boy 1% ga tegishli",
+      "stats": [
+        { "label": "Qashshoqlik", "value": "700M+" },
+        { "label": "Ishsizlar", "value": "197M" }
+      ]
+    },
+    {
+      "title": "Xavfsizlik tahdidlari",
+      "description": "Kiberxavfsizlik, terrorizm, migratsiya inqirozlari va mintaqaviy mojarolar global barqarorlikka tahdid solmoqda.",
+      "category": "XAVFSIZLIK",
+      "severity": 78,
+      "impact": "Har yili 100 million kishi migratsiyaga majbur",
+      "stats": [
+        { "label": "Qochqinlar", "value": "108M" },
+        { "label": "Kiber hujumlar", "value": "+38%" }
+      ]
+    },
+    {
+      "title": "Atrof-muhitning degradatsiyasi",
+      "description": "O'rmonlarning yo'qolishi, biologik xilma-xillikning kamayishi va plastik ifloslanishi ekotizimni buzmoqda.",
+      "category": "EKOLOGIYA",
+      "severity": 82,
+      "impact": "Har yili 10 million gektar o'rmon yo'qoladi",
+      "stats": [
+        { "label": "Turlar yo'qolishi", "value": "150" },
+        { "label": "Plastik chiqindi", "value": "400Mt" }
+      ]
+    },
+    {
+      "title": "Ijtimoiy adolatsizlik",
+      "description": "Irqiy, gender va ijtimoiy kamsitishlar, inson huquqlari buzilishi va ta'limdagi tengsizlik.",
+      "category": "JAMIYAT",
+      "severity": 75,
+      "impact": "Dunyoda 250 million bolalar maktabga bormaydi",
+      "stats": [
+        { "label": "Majburiy mehnat", "value": "50M" },
+        { "label": "Ta'limsiz", "value": "250M" }
+      ]
+    }
+  ],
+
+  "cta": {
+    "title": "Sizning hissangiz muhim!",
+    "description": "Katta muammolarni kichik qadamlar bilan hal qilish mumkin. Bugundan boshlang va o'z hissangizni qo'shing.",
+    "addProblem": "Muammo qo'shish",
+    "contribute": "Hissamni qo'shmoqchiman"
+  }
+}

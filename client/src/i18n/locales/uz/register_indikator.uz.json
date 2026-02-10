@@ -1,0 +1,15 @@
+{
+    "password_requirements.r1": "8+ belgi",
+    "password_requirements.r2": "Katta harf",
+    "password_requirements.r3": "Raqam",
+    "password_requirements.r4": "Maxsus belgi",
+
+
+    "steps": {
+      "sequence_of_steps.1": "Hujjatlar",
+      "sequence_of_steps.2": "Xavfsizlik",
+      "sequence_of_steps.3": "Profil",
+      "sequence_of_steps.4": "Tayyor"
+    }
+    
+}

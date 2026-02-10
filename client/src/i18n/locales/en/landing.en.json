@@ -1,0 +1,158 @@
+{
+  "hero": {
+    "badge": "A new solution for society",
+    "title_1": "Let’s solve problems",
+    "title_2": "together",
+    "description": " is a modern platform for identifying, discussing, and solving community issues. Together we build a better future!",
+    "cta_start": "Start Now",
+    "cta_view": "View Issues",
+    "participants": "5,800+ participants",
+    "rating": "4.9/5 rating",
+
+    "demo_issue": {
+      "title": "Issue #1024",
+      "status": "New",
+      "problem_title": "Street lighting issue",
+      "location": "Yunusabad, 12th block",
+      "description": "The street lighting system in the neighborhood is not functioning, posing a threat to residents' safety. The issue has been unresolved for 2 weeks.",
+      "votes": "vote",
+      "comments": "comment",
+      "support": "Support"
+    },
+    "stats": {
+      "active": "Active",
+      "resolved": "Resolved",
+      "total": "Total"
+    },
+    "resolution_rate": "Resolution Rate"
+},
+
+  "features_section": {
+    "title": "Why ProblemSolutions?",
+    "subtitle": "Our platform enables communities to solve problems quickly and efficiently",
+    "features": [
+      {
+        "title": "Report Issues",
+        "description": "Quickly and easily report community problems. Add any issue in just 3 minutes."
+      },
+      {
+        "title": "Collaborate with Community",
+        "description": "Discuss problems together and find solutions. Collaboration leads to stronger results."
+      },
+      {
+        "title": "Track Progress",
+        "description": "Follow the resolution process in real time. See every step clearly."
+      },
+      {
+        "title": "Comments & Feedback",
+        "description": "Share your thoughts and support others. Participate in active discussions."
+      },
+      {
+        "title": "Security",
+        "description": "Your data is protected and secure. Participate anonymously if you wish."
+      },
+      {
+        "title": "Solutions Library",
+        "description": "Use the experience of previously solved issues. Save time with ready-made solutions."
+      },
+      {
+        "common.details": "Learn More"
+      }
+    ]
+  },
+
+  "common": {
+    "details": "Learn More"
+  },
+
+  "stats_section": {
+    "stats": [
+      { "value": "1,250+", "label": "Resolved Issues" },
+      { "value": "5,800+", "label": "Active Users" },
+      { "value": "75+", "label": "Partner Organizations" },
+      { "value": "98.5%", "label": "Satisfaction Rate" }
+    ]
+  },
+
+  "how_it_works": {
+    "title": "How does it work?",
+    "subtitle": "Only 4 simple steps to get started",
+    "steps": [
+      {
+        "title": "Add an Issue",
+        "description": "Describe the problem you see and set the location."
+      },
+      {
+        "title": "Gather Community",
+        "description": "Bring together people who care about the issue and discuss."
+      },
+      {
+        "title": "Find a Solution",
+        "description": "Develop the best solution through collaboration."
+      },
+      {
+        "title": "Monitor Progress",
+        "description": "Track the resolution process in real time."
+      }
+    ]
+  },
+
+  "success_stories": {
+    "title": "Our Achievements",
+    "subtitle": "Achievements we reached together",
+    "solved_label": "Solved",
+    "result_label": "Result",
+    "stories": [
+      {
+        "title": "Street Lighting Issue",
+        "location": "Yunusabad District",
+        "solved": "Within 3 weeks",
+        "impact": "Benefited 10,000+ residents"
+      },
+      {
+        "title": "School Renovation Project",
+        "location": "Mirzo Ulugbek District",
+        "solved": "Within 2 months",
+        "impact": "Helped 500+ students"
+      },
+      {
+        "title": "Wellness Zone Creation",
+        "location": "Chilanzar District",
+        "solved": "Within 1 month",
+        "impact": "Improved health for 15,000+ residents"
+      }
+    ]
+  },
+
+  "testimonials": {
+    "title": "User Reviews",
+    "subtitle": "Comments from people using our platform",
+    "0": {
+      "name": "Aziza Alimova",
+      "role": "Community Activist",
+      "text": "ProblemHub helped us solve the street lighting issue in our neighborhood. Working together is amazing!"
+    },
+    "1": {
+      "name": "Javlon Ismoilov",
+      "role": "Student",
+      "text": "This platform shows the younger generation cares about their community. I want to contribute too."
+    },
+    "2": {
+      "name": "Dilnoza Xolmatova",
+      "role": "Businesswoman",
+      "text": "Professional approach and effective solutions. Every issue is acknowledged and resolved."
+    }
+  },
+  
+  "final_cta": {
+    "title": "Help Your Community Today!",
+    "description": "Sign up in minutes and contribute to solving issues. Let's build the future together!",
+    "free_register": "Free Registration",
+    "about_platform": "About the Platform",
+    "note": "No card details required. 100% free."
+  },
+  "footer_banner": {
+    "join_now": "Join Now!",
+    "solved_count": " 1,250+ issues already resolved."
+  }
+}

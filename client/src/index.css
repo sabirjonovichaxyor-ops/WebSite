@@ -1,0 +1,496 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+@layer base {
+    :root {
+        /* Vibrant & Energetic Theme - Bright Pink & Coral Orange */
+        --primary: 330 85% 60%;           /* Vibrant Hot Pink */
+        --primary-foreground: 0 0% 100%;
+        
+        --secondary: 15 55% 60%;          /* Bright Coral Orange */
+        --secondary-foreground: 0 0% 100%;
+        
+        --accent: 280 75% 65%;            /* Electric Purple */
+        --accent-foreground: 0 0% 100%;
+        
+        --background: 0 0% 100%;          /* Pure White */
+        --foreground: 240 10% 15%;        /* Deep Charcoal */
+        
+        --card: 0 0% 100%;
+        --card-foreground: 240 10% 15%;
+        
+        --popover: 0 0% 100%;
+        --popover-foreground: 240 10% 15%;
+        
+        --muted: 210 30% 96%;             /* Cool Light Gray */
+        --muted-foreground: 240 5% 45%;
+        
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        
+        --border: 210 20% 92%;            /* Subtle Gray Border */
+        --input: 210 20% 92%;
+        --ring: 330 85% 60%;
+        
+        --radius: 0.75rem;
+        
+        /* Custom Vibrant Variables */
+        --gradient-primary: linear-gradient(135deg, hsl(330, 85%, 60%) 0%, hsl(15, 90%, 60%) 100%);
+        --gradient-secondary: linear-gradient(135deg, hsl(15, 90%, 60%) 0%, hsl(280, 75%, 65%) 100%);
+        --gradient-hero: linear-gradient(135deg, hsl(330, 90%, 95%) 0%, hsl(15, 95%, 93%) 50%, hsl(280, 85%, 96%) 100%);
+        --gradient-card: linear-gradient(135deg, hsl(330, 75%, 65%) 0%, hsl(280, 70%, 70%) 100%);
+    }
+    
+    .dark {
+        /* Dark Mode - Vibrant Neon Style */
+        --primary: 330 85% 65%;
+        --primary-foreground: 0 0% 100%;
+        
+        --secondary: 15 90% 65%;
+        --secondary-foreground: 0 0% 100%;
+        
+        --accent: 280 75% 70%;
+        --accent-foreground: 0 0% 100%;
+        
+        --background: 240 10% 8%;
+        --foreground: 0 0% 98%;
+        
+        --card: 240 10% 12%;
+        --card-foreground: 0 0% 98%;
+        
+        --popover: 240 10% 12%;
+        --popover-foreground: 0 0% 98%;
+        
+        --muted: 240 10% 18%;
+        --muted-foreground: 0 0% 65%;
+        
+        --destructive: 0 75% 55%;
+        --destructive-foreground: 0 0% 100%;
+        
+        --border: 240 10% 22%;
+        --input: 240 10% 22%;
+        --ring: 330 85% 65%;
+        
+        --gradient-primary: linear-gradient(135deg, hsl(330, 85%, 65%) 0%, hsl(15, 90%, 65%) 100%);
+        --gradient-secondary: linear-gradient(135deg, hsl(15, 90%, 65%) 0%, hsl(280, 75%, 70%) 100%);
+        --gradient-hero: linear-gradient(135deg, hsl(240, 15%, 15%) 0%, hsl(280, 25%, 18%) 50%, hsl(330, 20%, 20%) 100%);
+        --gradient-card: linear-gradient(135deg, hsl(330, 75%, 60%) 0%, hsl(280, 70%, 65%) 100%);
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Space Grotesk', sans-serif;
+    }
+}
+
+@layer utilities {
+    .gradient-primary {
+        background: var(--gradient-primary);
+    }
+    
+    .gradient-secondary {
+        background: var(--gradient-secondary);
+    }
+    
+    .gradient-hero {
+        background: var(--gradient-hero);
+    }
+    
+    .gradient-card {
+        background: var(--gradient-card);
+    }
+    
+    .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+    }
+    
+    .dark .glass-effect {
+        background: rgba(20, 20, 25, 0.7);
+    }
+    
+    .text-gradient {
+        background: var(--gradient-primary);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}
+
+/* Global qo'shimcha CSS (tailwind.config.js ga qo'shing yoki alohida CSS faylga) */
+
+@layer utilities {
+  .card-hover-effect {
+    @apply transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl;
+  }
+  
+  .severity-indicator {
+    @apply relative overflow-hidden;
+  }
+  
+  .severity-indicator::after {
+    content: '';
+    @apply absolute inset-0 opacity-20 animate-pulse;
+  }
+}
+
+/* Animatsiyalar uchun */
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.8; }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Qo'shimcha CSS animatsiyalar */
+@layer utilities {
+  .problem-card-hover {
+    @apply transition-all duration-500 ease-out;
+  }
+  
+  .problem-card-hover:hover {
+    @apply -translate-y-2 shadow-2xl;
+    transform: translateY(-8px) scale(1.01);
+  }
+  
+  .severity-pulse {
+    animation: severity-pulse 2s ease-in-out infinite;
+  }
+  
+  @keyframes severity-pulse {
+    0%, 100% { 
+      opacity: 0.7;
+      transform: scale(1);
+    }
+    50% { 
+      opacity: 1;
+      transform: scale(1.02);
+    }
+  }
+  
+  .emoji-float {
+    animation: emoji-float 3s ease-in-out infinite;
+  }
+  
+  @keyframes emoji-float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+}
+
+/* Qo'shimcha CSS animatsiyalar (index.css ga qo'shing) */
+
+@layer utilities {
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient 3s ease infinite;
+  }
+  
+  @keyframes gradient {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+  
+  .feature-card {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .stat-card {
+    transition: all 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  }
+  
+  @keyframes dashFlow {
+    0% { transform: translateX(-20px); }
+    100% { transform: translateX(20px); }
+  }
+
+
+  /* Badge styles */
+  .badge-status {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+  
+  /* Glass effect enhancement */
+  .glass-effect {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .dark .glass-effect {
+    background: linear-gradient(
+      135deg,
+      rgba(0, 0, 0, 0.2) 0%,
+      rgba(0, 0, 0, 0.1) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Button hover effects */
+  .btn-primary {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .btn-primary::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.7s;
+  }
+  
+  .btn-primary:hover::after {
+    left: 100%;
+  }
+}
+
+@keyframes backgroundShift {
+  0% {
+    background-position: 
+      0% 0%,
+      0% 0%,
+      100% 100%,
+      50% 50%,
+      0 0;
+  }
+  100% {
+    background-position: 
+      100% 100%,
+      100% 100%,
+      0% 0%,
+      50% 50%,
+      20px 20px;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(10px, 10px) rotate(90deg);
+  }
+  50% {
+    transform: translate(20px, 5px) rotate(180deg);
+  }
+  75% {
+    transform: translate(10px, -5px) rotate(270deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+/* Floating dots animation */
+.floating-dots {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.floating-dots span {
+  position: absolute;
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 107, 107, 0.1);
+  border-radius: 50%;
+  animation: floatUp 15s linear infinite;
+  bottom: -150px;
+}
+
+.floating-dots span:nth-child(1) {
+  left: 25%;
+  width: 10px;
+  height: 10px;
+  animation-delay: 0s;
+  animation-duration: 15s;
+  background: rgba(255, 107, 107, 0.3);
+}
+
+.floating-dots span:nth-child(2) {
+  left: 10%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 2s;
+  animation-duration: 12s;
+  background: rgba(107, 107, 255, 0.3);
+}
+
+.floating-dots span:nth-child(3) {
+  left: 70%;
+  width: 15px;
+  height: 15px;
+  animation-delay: 4s;
+  animation-duration: 18s;
+  background: rgba(255, 107, 255, 0.3);
+}
+
+.floating-dots span:nth-child(4) {
+  left: 40%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 0s;
+  animation-duration: 11s;
+  background: rgba(255, 255, 107, 0.3);
+}
+
+.floating-dots span:nth-child(5) {
+  left: 65%;
+  width: 8px;
+  height: 8px;
+  animation-delay: 0s;
+  animation-duration: 20s;
+  background: rgba(107, 255, 255, 0.3);
+}
+
+.floating-dots span:nth-child(6) {
+  left: 75%;
+  width: 30px;
+  height: 30px;
+  animation-delay: 3s;
+  background: rgba(107, 255, 107, 0.3);
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-1000px) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* Animated gradient text */
+.text-gradient {
+  background: linear-gradient(
+    90deg,
+    #ff6b6b,
+    #ffa500,
+    #9370db,
+    #00bfff,
+    #32cd32,
+    #ff6b6b
+  );
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientText 3s ease infinite;
+}
+
+@keyframes gradientText {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+

@@ -1,0 +1,163 @@
+{
+  "hero": {
+    "badge": "Jamiyat uchun yangi yechim",
+    "title_1": "Muammolarni birgalikda",
+    "title_2": "hal qilaylik",
+    "description": " bu jamiyat muammolarini aniqlash, muhokama qilish va hal qilish uchun zamonaviy platforma. Birgalikda yaxshi kelajak quramiz!",
+    "cta_start": "Hoziroq boshlash",
+    "cta_view": "Muammolarni ko'rish",
+    "participants": "5,800+ ishtirokchi",
+    "rating": "4.9/5 reyting",
+
+    "demo_issue": {
+      "title": "Muammo #1024",
+      "status": "Yangi",
+      "problem_title": "Ko'cha yoritish muammosi",
+      "location": "Yunusobod, 12-mavze",
+      "description": "Mahalla ko'chalarida yoritish tizimi ishlamayapti...",
+      "votes": "ovoz",
+      "comments": "izoh",
+      "support": "Qo'llab-quvvatlash"
+    },
+
+    "stats": {
+      "active": "Faol",
+      "resolved": "Hal qilindi",
+      "total": "Jami"
+    },
+    "resolution_rate": "Hal qilinish darajasi"
+},
+
+  
+  "features_section": {
+    "title": "Nima uchun ProblemSolutions?",
+    "subtitle": "Platformamiz jamiyat a'zolariga muammolarni tez va samarali hal qilish imkonini beradi",
+    "features": [
+      {
+        "title": "Muammolarni bildirish",
+        "description": "Jamiyatdagi muammolarni tezkor va oson tarzda bildiring. Har qanday muammoni 3 daqiqada qo'shing."
+      },
+      {
+        "title": "Jamoa bilan hamkorlik",
+        "description": "Muammolarni birgalikda muhokama qiling va yechim toping. Hamkorlik orqali kuchliroq yechimlar."
+      },
+      {
+        "title": "Taraqqiyotni kuzating",
+        "description": "Muammolarning hal qilinish jarayonini real vaqtda kuzating. Har bir qadamni ko'ring."
+      },
+      {
+        "title": "Izohlar va fikrlar",
+        "description": "O'z fikrlaringizni bildiring va boshqalarni qo'llab-quvvatlang. Faol muhokamalarda qatnashing."
+      },
+      {
+        "title": "Xavfsizlik",
+        "description": "Ma'lumotlaringiz himoyalangan va xavfsiz. Anonimlik imkoniyati bilan ishtirok eting."
+      },
+      {
+        "title": "Yechimlar bazasi",
+        "description": "Hal qilingan muammolar tajribasidan foydalaning. Tayyor yechimlar bilan vaqt tejang."
+      },
+      {
+        "common.details": "Batafsil ma'lumot"
+      }
+    ]
+  },
+
+  "common": {
+    "details": "Batafsil ma'lumot"
+  },
+  
+  "stats_section": {
+    "stats": [
+      { "value": "1,250+", "label": "Hal qilingan muammolar" },
+      { "value": "5,800+", "label": "Faol foydalanuvchilar" },
+      { "value": "75+", "label": "Hamkor tashkilotlar" },
+      { "value": "98.5%", "label": "Mamnunlik darajasi" }
+    ]
+  },
+  
+  "how_it_works": {
+    "title": "Bu qanday ishlaydi?",
+    "subtitle": "Faollashtirish uchun faqat 4 oddiy qadam",
+    "steps": [
+      {
+        "title": "Muammoni qo'shing",
+        "description": "O'zingiz ko'rgan muammoni tasvirlang va joylashuvni belgilang"
+      },
+      {
+        "title": "Jamoani yig'ing",
+        "description": "Muammoga qiziqqan odamlarni yig'ing va muhokama qiling"
+      },
+      {
+        "title": "Yechimni toping",
+        "description": "Birlashgan kuchlar bilan eng yaxshi yechimni ishlab chiqing"
+      },
+      {
+        "title": "Natijani kuzating",
+        "description": "Muammoning hal qilinish jarayonini real vaqtda kuzating"
+      }
+    ]
+  },
+  
+  "success_stories": {
+    "title": "Erishgan Muvaffaqiyatlarimiz",
+    "subtitle": "Birgalikda erishgan muvaffaqiyatlarimiz",
+    "solved_label": "Hal qilindi",
+    "result_label": "Natija",
+    "stories": [
+      {
+        "title": "Ko'cha yoritgichlari muammosi",
+        "location": "Yunusobod tumani",
+        "solved": "3 hafta ichida",
+        "impact": "10,000+ aholi foydalandi"
+      },
+      {
+        "title": "Maktab ta'mirlash loyihasi",
+        "location": "Mirzo Ulug'bek tumani",
+        "solved": "2 oy ichida",
+        "impact": "500+ o'quvchi foyda ko'rdi"
+      },
+      {
+        "title": "Sog'lomlashtirish zonasini",
+        "location": "Chilonzor tumani",
+        "solved": "1 oy ichida",
+        "impact": "15,000+ aholi sog'lomlashtirildi"
+      }
+    ]
+  },
+  
+  "testimonials": {
+    "title": "Foydalanuvchilar fikrlari",
+    "subtitle": "Platformamizdan foydalanayotgan insonlarning sharhlari",
+    "0": {
+      "name": "Aziza Alimova",
+      "role": "Mahalla faoli",
+      "text": "ProblemHub yordamida mahallamizdagi ko'cha yoritish muammosini hal qildik. Hamkorlikda ishlash ajoyib narsa!"
+    },
+    "1": {
+      "name": "Javlon Ismoilov",
+      "role": "Talaba",
+      "text": "Bu platforma yosh avlodning o'z jamiyati uchun qayg'urishini ko'rsatadi. Men ham o'z hissamni qo'shmoqchiman."
+    },
+    "2": {
+      "name": "Dilnoza Xolmatova",
+      "role": "Ishbilarmon ayol",
+      "text": "Professional yondashuv va samarali yechimlar. Har bir muammo e'tiborga olinadi va hal qilinadi."
+    }
+  },
+  
+  "final_cta": {
+    "title": "Bugun jamiyatingizga yordam bering",
+    "description": "Bir necha daqiqada ro'yxatdan o'ting va muammolarni hal qilishga hissa qo'shing. Kelajakni birgalikda quramiz!",
+    "free_register": "Bepul ro'yxatdan o'tish",
+    "about_platform": "Platforma haqida",
+    "note": "Hech qanday karta ma'lumotlari talab qilinmaydi. 100% bepul."
+  },
+  
+  "footer_banner": {
+    "join_now": "Hozir qo'shiling!",
+    "solved_count": " 1,250+ muammo allaqachon hal qilindi."
+  }
+}
+
+

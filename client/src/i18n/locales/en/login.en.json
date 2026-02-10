@@ -1,0 +1,53 @@
+{
+  "brand": "ProblemSolutions",
+  "brand_description": "Solving community issues",
+
+  "headline_line1": "Engage with the community",
+  "headline_line2": "Work together",
+  "headline_description": "Join our platform to collaboratively identify, discuss, and solve problems.",
+
+  "features": {
+    "members": "5,800+ active members",
+    "solved": "1,250+ solved issues",
+    "security": "Bank-level security",
+    "realtime": "Real-time updates"
+  },
+
+  "testimonial_text": "With the platform, we solved a neighborhood issue in just one week. Collaborating is so convenient and effective!",
+  "testimonial_author": "Javlon Ismoilov",
+  "testimonial_rating": "Platform rating 4.9/5",
+  
+  "title": "Login",
+  "secure_login": "Secure login system",
+
+  "demo_login": "Login with demo account",
+  "demo_info": "Demo account for testing",
+
+  "or_email": "Or continue with email",
+
+  "error_title": "Error",
+
+  "email": "Email address",
+  "email_placeholder": "email@example.com",
+
+  "password": "Password",
+  "password_placeholder": "••••••••",
+  "forgot_password": "Forgot password?",
+
+  "remember_me": "Remember me",
+
+  "login_button": "Sign in",
+  "logging_in": "Signing in...",
+
+  "no_account": "Don't have an account?",
+  "register": "Register",
+
+  "social_login": "Continue with social networks",
+
+  "security_notice_title": "Security notice",
+  "security_notice_text": "Your account information will never be shared with third parties. Only you and system administrators can access it.",
+
+  "success_title": "Welcome!",
+  "success_text": "You have successfully logged in. Start contributing to solving community issues.",
+  "redirecting": "Redirecting to Dashboard..."
+}

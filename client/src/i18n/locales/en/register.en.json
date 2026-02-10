@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "title": "ProblemSolutions",
+    "subtitle": "Solving community problems"
+  },
+
+  "hero": {
+    "title_line1": "Together we",
+    "title_line2": "build the future",
+    "description": "Join a modern platform for identifying, discussing, and solving problems collaboratively."
+  },
+
+  "features": {
+    "members": "5,800+ active members",
+    "solved": "1,250+ solved issues",
+    "security": "Bank-level security",
+    "realtime": "Real-time updates"
+  },
+
+  "testimonials": {
+    "recommended": "Recommended by 5,800+ members",
+    "quote": "“With ProblemHub, we solved our neighborhood’s issue in just one week. Collaboration is amazing!”",
+    "author": "Aziza Alimova"
+  },
+
+  "form": {
+    "title": "Create Account",
+    "takes_time": "Takes about 3 minutes",
+
+    "full_name": "Full Name",
+    "full_name_placeholder": "Your first and last name",
+
+    "email": "Email Address",
+    "email_placeholder": "email@example.com",
+
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+
+    "or_continue_with": "or continue with",
+
+    "login_link": "Login",
+
+    "registering": "Registering...",
+
+    "register_button": "Register",
+
+    "have_an_account": "Already have an account?",
+
+    "by_registering": "By registering, you agree to the",
+    "terms_of_use": "Terms of Use",
+    "privacy_policy": "Privacy Policy",
+    "or": "and",
+    "agree": ".",
+
+    "password_requirements": {
+      "label": "Password strength:",
+      "weak": "Very weak",
+      "medium": "Weak",
+      "good": "Good",
+      "strong": "Very strong"
+    },
+
+    "password_match": {
+      "match": "Passwords match",
+      "no_match": "Passwords do not match"
+    },
+
+    "errors": {
+      "password_mismatch": "Passwords do not match",
+      "password_length": "Password must be at least 8 characters",
+      "password_weak": "Password is too weak. Please choose a stronger one"
+    },
+
+    "steps": {
+      "1": "Documents",
+      "2": "Security",
+      "3": "Profile",
+      "4": "Ready"
+    },
+
+    "success": {
+      "title": "Congratulations!",
+      "description": "Your account has been created successfully. Start contributing to community problem-solving.",
+      "redirecting": "Redirecting you to the main page..."
+    }
+  }
+}

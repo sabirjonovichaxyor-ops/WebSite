@@ -1,0 +1,8 @@
+{
+        
+    "password_requirements.r1": "8+ символов",
+    "password_requirements.r2": "Заглавная буква",
+    "password_requirements.r3": "Цифра",
+    "password_requirements.r4": "Специальный символ"
+ 
+}

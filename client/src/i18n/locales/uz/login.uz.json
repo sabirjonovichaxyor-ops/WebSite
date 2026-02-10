@@ -1,0 +1,53 @@
+{
+  "brand": "ProblemSolutions",
+  "brand_description": "Jamiyat muammolarini hal qilish",
+
+  "headline_line1": "Jamiyat bilan",
+  "headline_line2": "birgalikda ishlang",
+  "headline_description": "Muammolarni birgalikda aniqlash, muhokama qilish va hal qilish uchun jamoamizga qo'shiling.",
+
+  "features": {
+    "members": "5,800+ faol hamkasblar",
+    "solved": "1,250+ hal qilingan muammo",
+    "security": "Bank darajasida xavfsizlik",
+    "realtime": "Real vaqtda yangilanishlar"
+  },
+
+  "testimonial_text": "Platforma yordamida mahallamizdagi muammoni bir haftada hal qildik. Hamkorlikda ishlash juda qulay va samarali!",
+  "testimonial_author": "Javlon Ismoilov",
+  "testimonial_rating": "Platforma reytingi 4.9/5",
+
+  "title": "Kirish",
+  "secure_login": "Xavfsiz kirish tizimi",
+
+  "demo_login": "Demo hisob bilan kirish",
+  "demo_info": "Test qilish uchun demo hisob",
+
+  "or_email": "Yoki email orqali",
+
+  "error_title": "Xatolik",
+
+  "email": "Email manzil",
+  "email_placeholder": "email@example.com",
+
+  "password": "Parol",
+  "password_placeholder": "••••••••",
+  "forgot_password": "Parolni unutdingizmi?",
+
+  "remember_me": "Eslab qolish",
+
+  "login_button": "Tizimga kirish",
+  "logging_in": "Kirish amalga oshirilmoqda...",
+
+  "no_account": "Hisobingiz yo'qmi?",
+  "register": "Ro'yxatdan o'tish",
+
+  "social_login": "Ijtimoiy tarmoqlar orqali kirish",
+
+  "security_notice_title": "Xavfsizlik eslatmasi",
+  "security_notice_text": "Hisob ma'lumotlaringiz hech qachon uchinchi shaxslar bilan bo'lishilmaydi. Faqat siz va tizim administratorlari ko'ra oladi.",
+
+  "success_title": "Xush kelibsiz!",
+  "success_text": "Muvaffaqiyatli kirdingiz. Jamiyat muammolarini hal qilishga hissa qo'shing.",
+  "redirecting": "Dashboardga yo'naltirilmoqdasiz..."
+}

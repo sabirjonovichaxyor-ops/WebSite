@@ -1,0 +1,75 @@
+{
+  // ========== CLIENT (Vite + React) SETTINGS ==========
+  // Frontend uchun TypeScript compiler
+  "typescript.tsdk": "client/node_modules/typescript/lib",
+  
+  // ========== SUPABASE FUNCTIONS (Deno) SETTINGS ==========
+  // Supabase functions uchun Deno yoqish
+  "deno.enable": true,
+  "deno.lint": true,
+  "deno.unstable": true,
+  
+  // Faqat supabase functions papkasida Deno ni ishlating
+  "deno.enablePaths": [
+    "supabase/functions"
+  ],
+  
+  // Har bir function uchun config (agar kerak bo'lsa)
+  // "deno.config": "supabase/functions/export-issues/deno.json",
+  
+  // Import map (agar kerak bo'lsa)
+  // "deno.importMap": "supabase/functions/export-issues/import_map.json",
+  
+  // ========== LANGUAGE SPECIFIC SETTINGS ==========
+  // TypeScript fayllar uchun Deno formatter
+  // ...existing code...
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  // ...existing code...
+  
+  // ========== ESLINT CONFIG ==========
+  // ESLint ni faqat client papkasi uchun yoqing
+  "eslint.workingDirectories": [
+    { "directory": "client", "changeProcessCWD": true }
+  ],
+  
+  // Supabase functions uchun ESLint o'chirish
+  "eslint.enable": true,
+  
+  // ========== VALIDATION SETTINGS ==========
+  // TypeScript validation barcha fayllar uchun
+  "typescript.validate.enable": true,
+  "javascript.validate.enable": true,
+  
+  // Auto type acquisition
+  "typescript.disableAutomaticTypeAcquisition": false,
+  
+  // ========== EDITOR SETTINGS ==========
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  
+  // ========== FILE WATCHER EXCLUSIONS ==========
+  "files.watcherExclude": {
+    "**/node_modules": true,
+    "**/.git": true,
+    "**/dist": true,
+    "**/.next": true
+  },
+  
+  // ========== TERMINAL SETTINGS ==========
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  
+  // ========== WORKSPACE SETTINGS ==========
+  "workbench.editor.enablePreview": false,
+  "workbench.startupEditor": "none"
+}
